@@ -11,7 +11,7 @@ A free Minecraft Java client for Windows, with PvP tools, custom skies and a cos
 - **For fights:** PvP mode on one key, cooldown rings, a recap that shows what decided the fight, rivals and an aim range
 - **For the look:** eight custom skies, capes, wings, halos, kill effects and victory animations, all earned by playing
 - **For every day:** HUD editor, waypoints, zoom, a search through your chests, a lag detective and an FPS coach
-- **For 1.8.9:** CPS, combo, reach, keystrokes, a counter for potions and soup, 1.7 animations and PvP mode. The skies, the shop, rivals and the fight recap need 26.4.1.
+- **For 1.8.9:** CPS, combo, reach, keystrokes, a counter for potions and soup, 1.7 animations, PvP mode, the fight recap, rivals, the aim range and the whole cosmetics shop. The skies, waypoints, the chest search, the lag detective and the FPS coach need 26.4.1.
 - **Coming from Lunar:** the launcher can take over your HUD, crosshair and keys
 
 | | |
