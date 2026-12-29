@@ -11,6 +11,7 @@ A free Minecraft Java client for Windows, with PvP tools, custom skies and a cos
 - **For fights:** PvP mode on one key, cooldown rings, a recap that shows what decided the fight, rivals and an aim range
 - **For the look:** eight custom skies, capes, wings, halos, kill effects and victory animations, all earned by playing
 - **For every day:** HUD editor, waypoints, zoom, a search through your chests, a lag detective and an FPS coach
+- **For 1.8.9:** CPS, combo, reach, keystrokes, a counter for potions and soup, 1.7 animations and PvP mode. The skies, the shop, rivals and the fight recap need 26.4.1.
 - **Coming from Lunar:** the launcher can take over your HUD, crosshair and keys
 
 | | |
@@ -22,7 +23,7 @@ A free Minecraft Java client for Windows, with PvP tools, custom skies and a cos
 
 - Windows
 - Your own Minecraft Java account. You sign in on Microsoft's own page, and EbnerClient never sees your password.
-- It plays Minecraft 26.4.1. A version for 1.8.9 is planned next.
+- It plays Minecraft 26.4.1 and 1.8.9. Pick the version on the Versions page of the launcher.
 
 ## Check your download
 
